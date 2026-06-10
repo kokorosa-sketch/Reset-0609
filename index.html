@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RESET — 10-min Body Reset</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="splash" class="splash-screen active" aria-hidden="true">
+    <div class="splash-inner">
+      <div class="splash-copy">Preparing your reset</div>
+      <div class="splash-loader" aria-hidden="true">
+        <span class="splash-dot"></span>
+        <span class="splash-dot"></span>
+        <span class="splash-dot"></span>
+      </div>
+    </div>
+  </section>
+
+  <main class="app">
+
+    <!-- ENTRY / LOGIN -->
+    <section id="entry" class="screen">
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 600 260" preserveAspectRatio="xMidYMid meet" class="illustration">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0" stop-color="#e8f6f0"/>
+              <stop offset="1" stop-color="#f6fbf9"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="600" height="260" rx="18" fill="url(#g)" />
+          <circle cx="120" cy="140" r="70" fill="#f0f7f3" />
+          <path d="M380 60c40 40 80 20 120 60v80H260c-20-60 40-160 120-140z" fill="#f7faf9"/>
+        </svg>
+      </div>
+
+      <div class="entry-body">
+        <h1 class="hero">10 minutes to reset your body.</h1>
+        <p class="hero-sub">A calm, low-pressure reset to feel a little lighter — no equipment needed.</p>
+        <div class="auth">
+          <button class="btn btn-ghost">Continue with Apple</button>
+          <button class="btn btn-ghost">Continue with Google</button>
+          <button class="btn btn-link" id="skipLogin">Continue without account</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOME -->
+    <section id="home" class="screen">
+      <div class="hero-block">
+        <p class="greeting">Good evening, Anna</p>
+        <h2 class="title">Take a gentle 10-minute RESET</h2>
+        <p class="support">No equipment · Beginner friendly · Full body</p>
+        <button id="startReset" class="btn btn-primary">Start Reset</button>
+        <div class="intention">Today's intention: Move for 10 minutes and feel slightly lighter.</div>
+      </div>
+
+      <section class="recommended">
+        <h3 class="section-title">Recommended Resets</h3>
+        <div class="cards">
+          <article class="card">
+            <div class="thumb"><svg viewBox="0 0 80 56"><rect width="80" height="56" rx="8" fill="#f3fbf8"/></svg></div>
+            <div class="meta"><strong>Desk Reset</strong><span class="muted">5 min · gentle</span></div>
+          </article>
+          <article class="card">
+            <div class="thumb"><svg viewBox="0 0 80 56"><rect width="80" height="56" rx="8" fill="#fff7f2"/></svg></div>
+            <div class="meta"><strong>Neck & Shoulder</strong><span class="muted">6 min · relaxed</span></div>
+          </article>
+          <article class="card">
+            <div class="thumb"><svg viewBox="0 0 80 56"><rect width="80" height="56" rx="8" fill="#f6f7fb"/></svg></div>
+            <div class="meta"><strong>Energy Reset</strong><span class="muted">4 min · quick</span></div>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <!-- PRE-RESET CONFIRMATION -->
+    <section id="confirm" class="screen">
+      <div class="preview">
+        <div class="preview-thumb">
+          <svg viewBox="0 0 480 270"><rect width="480" height="270" rx="12" fill="#f6fbf8"/></svg>
+        </div>
+        <div class="preview-meta">
+          <h3 class="confirm-title">10-min Full Body Reset</h3>
+          <p class="confirm-sub">10 min · Full body · No equipment</p>
+          <p class="benefits">Feel looser, calmer, and a little more centred.</p>
+        </div>
+      </div>
+      <div class="confirm-actions">
+        <button id="startNow" class="btn btn-primary">Start now</button>
+      </div>
+      <button id="backToHome" class="btn btn-link">Go back</button>
+    </section>
+
+    <!-- ACTIVE RESET — WORKOUT -->
+    <section id="workout" class="screen">
+      <div class="video-area" aria-hidden="true">
+        <svg viewBox="0 0 640 360"><rect width="640" height="360" rx="16" fill="#f7fbf9"/></svg>
+      </div>
+
+      <div class="workout-top">
+        <div id="timer" class="timer">10:00</div>
+        <div id="microcopy" class="microcopy">Breathe slowly</div>
+      </div>
+
+      <div class="exercise">
+        <div id="currentExercise" class="exercise-current">Slow Squats</div>
+        <div id="nextExercise" class="exercise-next">Next: Shoulder Rolls</div>
+      </div>
+
+      <div class="controls">
+        <button id="pauseBtn" class="btn btn-primary small">Pause</button>
+        <button id="skipBtn" class="btn btn-subtle small">Skip</button>
+        <button id="endBtn" class="btn btn-subtle small">End</button>
+      </div>
+    </section>
+
+    <!-- COMPLETION -->
+    <section id="complete" class="screen">
+      <div class="complete-hero">
+        <div class="check">✓</div>
+        <h3 class="complete-title">Reset Complete</h3>
+        <p class="complete-msg">Your body feels lighter. Keep this rhythm.</p>
+      </div>
+      <div class="complete-celebrate" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <div class="reflection">
+        <label class="ref-label">How do you feel?</label>
+        <div class="ref-options">
+          <button class="btn btn-subtle ref">Better</button>
+          <button class="btn btn-subtle ref">About the same</button>
+          <button class="btn btn-subtle ref">Still tired</button>
+        </div>
+      </div>
+
+      <div class="complete-actions">
+        <button id="another" class="btn btn-primary">Do another 5-min stretch</button>
+        <button id="finish" class="btn btn-link">Finish for today</button>
+      </div>
+    </section>
+
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
